@@ -1,0 +1,7 @@
+streamlit>=1.42.0
+pandas>=2.2.0
+numpy>=1.26.0
+yfinance>=0.2.54
+pytrends>=4.9.2
+requests>=2.32.0
+vaderSentiment>=3.3.2
